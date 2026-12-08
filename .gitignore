@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+.local-run/
+/data/
+*.log
+*.env
+.env
+.env.*
+!.env.example
+*.secret
+*.pem
+*.jks
+*.p12
+*.zip
