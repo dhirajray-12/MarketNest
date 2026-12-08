@@ -11,11 +11,22 @@ Browse departments, discover products, and manage listings and orders from one s
 [![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)](backend/pom.xml)
 [![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?logo=mysql&logoColor=white)](#quick-start)
 
-[Preview](#preview) · [Features](#features) · [Architecture](#architecture) · [Quick start](#quick-start) · [API](#rest-api)
+[Tech Stack](#tech-stack) · [Preview](#preview) · [Features](#features) · [Architecture](#architecture) · [Quick start](#quick-start) · [API](#rest-api)
 
 </div>
 
 ---
+
+## Tech Stack
+
+| Layer | Technologies |
+| --- | --- |
+| **Frontend** | React 18, TypeScript 4.9, Redux Toolkit, React Router, Axios |
+| **UI** | Tailwind CSS 3, Material UI 5, shadcn-inspired styling |
+| **Backend** | Java 17, Spring Boot 4.2.0, Spring MVC, Spring Security, Spring Data JPA, Hibernate |
+| **Database** | MySQL 8.4 |
+| **Build tools** | Maven Wrapper, npm, Create React App |
+| **Optional integrations** | Stripe and Razorpay for payments, Cloudinary for image uploads, SMTP for email, Gemini for the shopping assistant |
 
 ## Preview
 
